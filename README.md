@@ -1,7 +1,7 @@
 # Data-Structures-Lab-Final-Project
 # RouteWise
 
-RouteWise is a C++14 console application for managing parcel deliveries and planning routes across a city road network. It was developed as a semester project for the CL2001 Data Structures Lab at FAST-NUCES.
+RouteWise is a C++14 console application for managing parcel deliveries and planning routes across a city road network.
 
 Users can register customers and parcels, track shipments, schedule normal and urgent deliveries, and view completed deliveries. Normal requests are dispatched in arrival order using a circular queue. Urgent requests take precedence and are handled by a max heap, with arrival order breaking priority ties. A stack lets users undo the latest delivery operation.
 
